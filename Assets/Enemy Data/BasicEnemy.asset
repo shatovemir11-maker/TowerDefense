@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dac8119048f7100459d346279b5065cb, type: 3}
+  m_Name: BasicEnemy
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  enemyName: "\u0411\u0430\u0437\u043E\u0432\u044B\u0439"
+  sprite: {fileID: 21300000, guid: fb3a173899d2bf14c996dd909b2d2d67, type: 3}
+  speed: 3
+  health: 100
+  goldReward: 10
+  color: {r: 1, g: 1, b: 1, a: 1}
+  scale: 2.5
+  minLevel: 1
+  weight: 3

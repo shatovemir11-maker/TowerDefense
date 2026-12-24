@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aefa822ab8df66489739690028f3007, type: 3}
+  m_Name: CannonTower
+  m_EditorClassIdentifier: Assembly-CSharp::TowerData
+  towerName: "\u041F\u0443\u0448\u043A\u0430"
+  sprite: {fileID: 21300000, guid: 7377ad56dc62ef34f9ad43cda0133305, type: 3}
+  cost: 100
+  range: 6.5
+  fireRate: 0.8
+  damage: 70
+  towerColor: {r: 1, g: 0.5469046, b: 0, a: 1}
+  upgradeCost: 40
+  damageBonus: 15
+  rangeBonus: 0.5
+  fireRateBonus: 0.4
